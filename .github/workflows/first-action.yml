@@ -4,7 +4,7 @@ jobs:
   firstjob:
    runs-on: windows-latest
    steps:
-     - name: Print greetingname: Print Goodbye
+     - name: Print Goodbye
        run: echo "Hello World"
      - name: Print Goodbye
        run_ echo "DOne - bye"
