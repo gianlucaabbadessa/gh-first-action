@@ -7,6 +7,6 @@ jobs:
      - name: Print Goodbye
        run: echo "Hello World"
      - name: Print Goodbye
-       run_ echo "DOne - bye"
+       run: echo "Done - bye"
     
        
